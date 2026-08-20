@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+results/raw/*
+results/processed/*
+data/*.gz
